@@ -38,3 +38,29 @@ Thumbs.db
 # Logs
 # =========================
 *.log
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# ML Artifacts / Models (IMPORTANT)
+# =========================
+artifacts/
+*.pkl
+*.joblib
+*.h5
+
+# =========================
+# Large Datasets
+# =========================
+Data/
+*.csv
+
+# =========================
+# Python Packaging
+# =========================
+*.egg-info/
+dist/
+build/
